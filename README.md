@@ -59,5 +59,3 @@ streamlit run app.py
 - MIT-BIH Arrhythmia Database: Moody GB, Mark RG. IEEE Eng Med Biol 2001; Goldberger AL et al., PhysioNet, Circulation 2000.
 - Libraries: NeuroKit2 (Makowski et al., 2021), wfdb-python, Streamlit, pandas, matplotlib.
 
-## AI tools used
-Claude (Anthropic) helped plan the project, write the code step by step, and draft this README. I ran every experiment and checked the results myself.
